@@ -40,11 +40,11 @@ target 'PolyvCloudClassDemo' do
 # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
 use_frameworks!
 
-# Pods for PolyvCloudClassDemo
-pod 'PolyvCloudClassSDK', '~> 0.3.0' # polyv 云课堂 SDK
-
-pod 'SDWebImage', '~> 4.4.0'
 pod 'MBProgressHUD', '~> 1.1.0'
+
+# Pods for PolyvCloudClassDemo
+pod 'PolyvCloudClassSDK', '~> 0.5.0' # polyv 云课堂 SDK
+
 end
 ```
 
