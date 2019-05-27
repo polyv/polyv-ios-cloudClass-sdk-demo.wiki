@@ -74,7 +74,7 @@ end
 ####    直播：
 
 ```
-1.在AppDelegate.m文件中设置直播配置单例的信息为#### 前置条件 里申请的'channelId','appId','userId','appSecret'
+1.在AppDelegate.m文件中设置直播配置单例的信息的 `appId`、 `userId`、 `appSecret` 属性, `channelId` 由用户传入或进入直播页前设置
 ```
 
 PLVLiveViewController 是直播播放器的ViewControlle ，用户可以通过布局或者是new的方式创建实例
