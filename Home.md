@@ -86,6 +86,6 @@ PLVLiveViewController 是直播播放器的ViewControlle ，用户可以通过�
 ```
 1.在AppDelegate.m文件中设置回放点播配置单例的信息为#### 前置条件 里申请的‘vId’
 ```
-PLVVodViewController是回放点播播放器的ViewControlle ，用户可以通过布局或者是new的方式创建实例
+PLVVodViewController是回放点播播放器的ViewController ，用户可以通过布局或者是new的方式创建实例
 
 ### 
